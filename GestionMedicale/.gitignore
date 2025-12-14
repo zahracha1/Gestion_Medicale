@@ -1,0 +1,25 @@
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+build/
+.metadata/
+
+# Fichiers compilés
+*.class
+*.war
+*.jar
+
+# Logs
+*.log
+
+# Base de données
+*.db
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Environnements
+/target/
